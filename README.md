@@ -1,4 +1,3 @@
 # Face Detection Android
 
-Basit bir yüz algılama uygulaması. Android CameraX ve ML Kit Face Detection kullanarak gerçek zamanlı yüz tespiti yapar.
-
+A simple face detection app using Android CameraX and ML Kit Face Detection for real-time face detection.
